@@ -27,7 +27,23 @@ purpose and no other person.</p>
 <li>It does not access, collect, or share any other person's data.</li>
 <li>It does not read analytics, comments, or subscriber information.</li>
 </ul>
+
+<h2>How it works</h2>
+<p>The owner produces a video file on his own computer, then runs Gembel Klip Uploader locally.
+The tool authenticates with the owner's own Google account using OAuth 2.0 with the single scope
+<code>https://www.googleapis.com/auth/youtube.upload</code>, uploads the file to the owner's own
+YouTube channel through the official YouTube Data API, sets the title, description, category and
+privacy status, and prints the resulting video link. Nothing runs on a server and no one else can
+use the tool.</p>
+<h2>Why API access is needed</h2>
+<p>Manual uploading through YouTube Studio is slow and error-prone when publishing several finished
+videos per day. API access lets the owner automate only the mechanical upload step for his own
+channel, while all creative work and publishing decisions remain his.</p>
+<h2>Data and privacy</h2>
+<p>The tool accesses no data other than what the single upload scope provides, stores only the
+owner's OAuth token locally, and shares nothing with third parties. Full details are in the
+<a href="privacy.html">Privacy Policy</a>.</p>
 <p>Read our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
-<footer>Contact: septadoni12@gmail.com · Last updated: 7 December 2026</footer>
+<footer>Contact: septadoni12@gmail.com · Last updated: 10 December 2026</footer>
 </body>
 </html>
